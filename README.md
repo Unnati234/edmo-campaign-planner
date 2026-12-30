@@ -2,7 +2,7 @@
 
 A marketing user turns an event brief into approved, ready-to-launch campaigns for the fictional Connected University. Launch is simulated.
 
-**Live demo:** _add your Render link here_
+**Live demo:** https://edmo-campaign-planner-6zpp.onrender.com/
 
 ## Setup (Node.js 22.12 or newer)
 
