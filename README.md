@@ -83,4 +83,4 @@ These are planning assumptions, not measured results. Published figures are cost
 
 ## How AI tools were used
 
-I used Claude to plan the work and to generate the code, tests and this README. _Add what you reviewed, tested and changed yourself._
+I used Claude to plan the work and to generate the code, tests and this README. 
